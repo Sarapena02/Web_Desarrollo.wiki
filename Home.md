@@ -3,6 +3,7 @@
 ## Integrantes
 ### Juan David Hernandez
 (descripción, foto, etc.)
+Soy Juan David Hernandez, tengo 20 años, estoy estudiando ingeniería de sistemas y bioingeniería, me interesan mucho las tecnologías emergentes en la rama de la salud. me gusta programar en java y en c++. en mis tiempos libres suelo jugar video juegos, hacer ejercicio o salir a dar una vuelta.
 
 ### Sara Juliana Peña Gómez
 (https://github.com/Sarapena02/Web_Desarrollo/assets/94878936/180cd833-8a09-457b-84df-6af3b214b58c)
